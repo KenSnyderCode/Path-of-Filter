@@ -2,8 +2,8 @@
 # Automatically generated daily from live poe.ninja market data.
 # This is an independent, community-run project — not affiliated with
 # GGG, poe.ninja, NeverSink, or FilterBlade.
-# League: Forbidden Rites
-# Generated: 2026-12-07T07:25:39.538146+00:00
+# League: Conquerors of Wraeclast
+# Generated: 2026-12-13T07:24:16.866232+00:00
 #
 # Categories not covered by this filter (weapons, armour, gems, waystones, etc.)
 # intentionally fall through to the game's default visibility — this filter never
@@ -11,20 +11,9 @@
 
 # ===== Currency =====
 
-# Mythic (2 basetypes)
+# Exceptional (2 basetypes)
 Show
     BaseType == "Hinekora's Lock" "Mirror of Kalandra"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
-
-# Exceptional (8 basetypes)
-Show
-    BaseType == "Architect's Orb" "Crystallised Corruption" "Fracturing Orb" "Orb of Extraction" "Perfect Chaos Orb" "Perfect Exalted Orb" "Vaal Catalysing Infuser" "Vaal Cultivation Orb"
     SetFontSize 40
     SetTextColor 255 255 255
     SetBorderColor 255 128 0
@@ -33,9 +22,9 @@ Show
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-# Valuable (10 basetypes)
+# Valuable (1 basetypes)
 Show
-    BaseType == "Ancient Infuser" "Core Destabiliser" "Divine Orb" "Greater Chaos Orb" "Kopec's Orb of Sacrifice" "Orb of Annulment" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser"
+    BaseType == "Fracturing Orb"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -43,51 +32,31 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (11 basetypes)
+# Notable (10 basetypes)
 Show
-    BaseType == "Arcanist's Etcher" "Chaos Orb" "Cryptic Key" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Regal Orb" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Vaal Arcanist's Infuser"
+    BaseType == "Architect's Orb" "Crystallised Corruption" "Divine Orb" "Greater Chaos Orb" "Orb of Extraction" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (9 basetypes)
+# Common (17 basetypes)
 Show
-    BaseType == "Armourer's Scrap" "Blacksmith's Whetstone" "Exalted Orb" "Greater Orb of Augmentation" "Orb of Alchemy" "Orb of Chance" "Regal Orb" "Scroll of Wisdom" "Vaal Orb"
+    BaseType == "Armourer's Scrap" "Artificer's Orb" "Blacksmith's Whetstone" "Chaos Orb" "Exalted Orb" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Orb of Transmutation" "Greater Regal Orb" "Orb of Alchemy" "Orb of Annulment" "Orb of Chance" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb"
     SetFontSize 24
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
+# Chaff (7 basetypes)
+Hide
+    BaseType == "Arcanist's Etcher" "Greater Orb of Augmentation" "Lesser Jeweller's Orb" "Orb of Augmentation" "Orb of Transmutation" "Regal Orb" "Vaal Orb"
+
 # ===== Uniques - UniqueWeapons =====
 
-# Mythic (3 basetypes)
+# Valuable (4 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Runemastered Aberrant Sledge" "Runemastered Runic Fork" "Runic Fork"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
-
-# Exceptional (6 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Aberrant Sledge" "Grand Spear" "Runeforged Morning Star" "Runeforged Vicious Talisman" "Runemastered Tense Crossbow" "Runemastered Torment Club"
-    SetFontSize 40
-    SetTextColor 255 255 255
-    SetBorderColor 255 128 0
-    SetBackgroundColor 90 30 0 200
-    PlayAlertSound 6 250
-    MinimapIcon 1 Orange Star
-    PlayEffect Orange
-
-# Valuable (15 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Heartwood Shortbow" "Runeforged Barbed Spear" "Runeforged Crescent Quarterstaff" "Runeforged Crumbling Maul" "Runeforged Marching Mace" "Runeforged Oak Greathammer" "Runeforged Pointed Maul" "Runeforged Spiked Club" "Runeforged Tense Crossbow" "Runeforged Winged Spear" "Runemastered Dyad Crossbow" "Runemastered Familial Talisman" "Runemastered Felled Greatclub" "Runemastered Nettle Talisman" "Shrine Sceptre"
+    BaseType == "Ashbark Talisman" "Heavy Bow" "Totemic Greatclub" "Vampiric Longsword"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -95,29 +64,59 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (32 basetypes)
+# Notable (20 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Ashbark Talisman" "Barbed Spear" "Composite Bow" "Desolate Crossbow" "Fanatic Bow" "Giant Maul" "Heavy Bow" "Helix Spear" "Morning Star" "Oak Greathammer" "Perching Staff" "Pronged Spear" "Reflecting Staff" "Runeforged Dualstring Bow" "Runeforged Kalguuran Forgehammer" "Runeforged Leaden Greathammer" "Runeforged Recurve Bow" "Runeforged Shortbow" "Runeforged Steelpoint Quarterstaff" "Runeforged Studded Greatclub" "Runeforged Warden Bow" "Runemastered Ironhead Spear" "Runemastered Warding Quarterstaff" "Siphoning Wand" "Spiked Club" "Stoic Sceptre" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Twisted Wand" "Warding Quarterstaff" "Winged Spear"
+    BaseType == "Commander Sword" "Desolate Crossbow" "Glass Shank" "Greatbow" "Helix Spear" "Morning Star" "Permafrost Staff" "Runeforged Ironhead Spear" "Runeforged Leaden Greathammer" "Runeforged Recurve Bow" "Runeforged Steelpoint Quarterstaff" "Runeforged Zealot Bow" "Runemastered Dyad Crossbow" "Runemastered Ironhead Spear" "Runemastered Warding Quarterstaff" "Sanctuary Sword" "Siphoning Wand" "Spiked Club" "Tribal Bow" "Twilight Longsword"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (77 basetypes)
+# Common (74 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Acrid Wand" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Bone Wand" "Changeling Talisman" "Chiming Staff" "Crescent Quarterstaff" "Crude Bow" "Crumbling Maul" "Cultist Greathammer" "Dualstring Bow" "Dyad Crossbow" "Execratus Hammer" "Familial Talisman" "Felled Greatclub" "Flanged Mace" "Forge Maul" "Forked Spear" "Gelid Staff" "Gothic Quarterstaff" "Hardwood Spear" "Hunting Spear" "Ironhead Spear" "Kalguuran Forgehammer" "Leaden Greathammer" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Marching Mace" "Nettle Talisman" "Omen Sceptre" "Permafrost Staff" "Pointed Maul" "Pyrophyte Staff" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Runeforged Changeling Talisman" "Runeforged Crude Bow" "Runeforged Cultist Greathammer" "Runeforged Dyad Crossbow" "Runeforged Familial Talisman" "Runeforged Felled Greatclub" "Runeforged Forge Maul" "Runeforged Forked Spear" "Runeforged Gothic Quarterstaff" "Runeforged Hardwood Spear" "Runeforged Hunting Spear" "Runeforged Ironhead Spear" "Runeforged Long Quarterstaff" "Runeforged Makeshift Crossbow" "Runeforged Nettle Talisman" "Runeforged Slim Mace" "Runeforged Temple Maul" "Runeforged War Spear" "Runeforged Warpick" "Runeforged Wooden Club" "Runeforged Wrapped Quarterstaff" "Runeforged Zealot Bow" "Shortbow" "Slim Mace" "Steelpoint Quarterstaff" "Studded Greatclub" "Temple Maul" "Tense Crossbow" "Vicious Talisman" "Volatile Wand" "Voltaic Staff" "War Spear" "Warden Bow" "Warpick" "Withered Wand" "Wooden Club" "Wrapped Quarterstaff" "Wyrm Quarterstaff" "Zealot Bow"
+    BaseType == "Acrid Wand" "Arced Blade" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Barbed Spear" "Barrier Quarterstaff" "Bastard Sword" "Bloodletting Dagger" "Bone Wand" "Changeling Talisman" "Chiming Staff" "Clasped Sceptre" "Composite Bow" "Crescent Quarterstaff" "Crone Knife" "Crude Bow" "Crumbling Maul" "Cultist Greathammer" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Execratus Hammer" "Familial Talisman" "Felled Greatclub" "Forge Maul" "Forked Spear" "Frigid Wand" "Galvanic Wand" "Gelid Staff" "Gothic Quarterstaff" "Hardwood Spear" "Hunting Spear" "Ironhead Spear" "Kalguuran Forgehammer" "Leaden Greathammer" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Marching Mace" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Pointed Maul" "Pyrophyte Staff" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Roaring Staff" "Runeforged Dyad Crossbow" "Seaglass Spear" "Searing Wand" "Shortbow" "Shortsword" "Sickle Sword" "Slim Mace" "Steelpoint Quarterstaff" "Studded Greatclub" "Temple Maul" "Tense Crossbow" "Torment Club" "Trarthan Cannon" "Vicious Talisman" "Volatile Wand" "Voltaic Staff" "War Spear" "Warden Bow" "Warding Quarterstaff" "Warpick" "Winged Spear" "Withered Wand" "Wooden Club" "Wrapped Quarterstaff" "Zealot Bow"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
 # ===== Uniques - UniqueArmours =====
 
+# Valuable (5 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Adorned Coat" "Embroidered Gloves" "Furtive Wraps" "Plumed Cap" "Primal Markings"
+    SetFontSize 36
+    SetTextColor 255 255 255
+    SetBorderColor 255 0 255
+    SetBackgroundColor 60 0 60 180
+    PlayAlertSound 4 225
+    MinimapIcon 1 Pink Star
+
+# Notable (31 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Ancient Visor" "Arcane Raiment" "Array Buckler" "Assassin Garb" "Blacksteel Tower Shield" "Broadhead Quiver" "Champion Cuirass" "Crucible Tower Shield" "Decorated Helm" "Featherweight Boots" "Fierce Greathelm" "Fine Bracers" "Garment" "Gauze Wraps" "Heroic Armour" "Intricate Crest Shield" "Knight Armour" "Lattice Sandals" "Leather Vest" "Ornate Gauntlets" "Penetrating Quiver" "Reckoner Jacket" "Riveted Mitts" "Runemastered Iron Cuirass" "Sacred Focus" "Sacrificial Regalia" "Secured Leggings" "Shaman Mantle" "Smuggler Coat" "Tenebrous Crown" "Viper Cap"
+    SetFontSize 32
+    SetTextColor 255 255 255
+    SetBorderColor 0 200 255
+    SetBackgroundColor 0 30 60 160
+
+# Common (180 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Aged Cuffs" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Leggings" "Ancient Mail" "Antler Focus" "Ascetic Garb" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment" "Braced Sabatons" "Braced Tower Shield" "Brimmed Helm" "Bronze Greaves" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Chieftain Cuirass" "Cleric Vestments" "Cloaked Mail" "Conqueror Plate" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Crown" "Death Mask" "Deified Crest Shield" "Destroyer Mitts" "Doubled Gauntlets" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Explorer Armour" "Face Mask" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felt Cap" "Fire Quiver" "Firm Bracers" "Frayed Shoes" "Full Plate" "Fur Plate" "Gilded Vestments" "Gladiator Armour" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Crown" "Heraldric Tower Shield" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Lavish Crown" "Layered Gauntlets" "Leather Buckler" "Leatherbound Hood" "Lizardscale Boots" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Monument Greaves" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Quilted Vest" "Rampart Tower Shield" "Reefsteel Greaves" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rope Cuffs" "Rough Greaves" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacrificial Mantle" "Scale Mail" "Scholar's Raiment" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shrouded Vest" "Sigil Crest Shield" "Silk Robe" "Silk Slippers" "Soldier Greathelm" "Solid Mask" "Sombre Gloves" "Spiked Buckler" "Spined Bracers" "Spiral Wraps" "Spired Greathelm" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Stitched Gloves" "Stocky Mitts" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Vest" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Torn Gloves" "Toxic Quiver" "Tribal Mask" "Trimmed Greaves" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Vermeil Circlet" "Visored Helm" "Volant Quiver" "Voodoo Focus" "Votive Raiment" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wooden Buckler" "Woven Focus" "Wrapped Greathelm" "Wrapped Sandals"
+    SetFontSize 22
+    SetTextColor 200 200 200
+    SetBorderColor 120 120 120
+
+# ===== Uniques - UniqueAccessories =====
+
 # Mythic (1 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Runemastered Enlightened Robe"
+    BaseType == "Utility Belt"
     SetFontSize 45
     SetTextColor 255 255 255
     SetBorderColor 255 215 0
@@ -126,10 +125,10 @@ Show
     MinimapIcon 2 Yellow Star
     PlayEffect Yellow
 
-# Exceptional (17 basetypes)
+# Exceptional (1 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Chain Tiara" "Crucible Tower Shield" "Garment" "Grand Regalia" "Runemastered Ancient Leggings" "Runemastered Ancient Visor" "Runemastered Armoured Cap" "Runemastered Armoured Vest" "Runemastered Corvus Mantle" "Runemastered Covert Hood" "Runemastered Fine Bracers" "Runemastered Lattice Sandals" "Runemastered Plumed Focus" "Runemastered Primal Markings" "Runemastered Smuggler Coat" "Runemastered Viper Cap" "Sacred Focus"
+    BaseType == "Prismatic Ring"
     SetFontSize 40
     SetTextColor 255 255 255
     SetBorderColor 255 128 0
@@ -138,10 +137,10 @@ Show
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-# Valuable (36 basetypes)
+# Valuable (4 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Armoured Cap" "Glacial Fortress" "Grand Manchettes" "Moulded Mitts" "Ornate Ringmail" "Primed Quiver" "Runeforged Champion Cuirass" "Runemastered Altar Robe" "Runemastered Ancient Mail" "Runemastered Array Buckler" "Runemastered Blacksteel Tower Shield" "Runemastered Brimmed Helm" "Runemastered Cinched Boots" "Runemastered Cleric Vestments" "Runemastered Crucible Tower Shield" "Runemastered Death Mask" "Runemastered Decorated Helm" "Runemastered Embroidered Gloves" "Runemastered Exquisite Vest" "Runemastered Havoc Raiment" "Runemastered Heraldric Tower Shield" "Runemastered Heroic Armour" "Runemastered Leatherbound Hood" "Runemastered Ornate Ringmail" "Runemastered Sacrificial Regalia" "Runemastered Scale Mail" "Runemastered Spired Greathelm" "Runemastered Stocky Mitts" "Runemastered Strider Vest" "Runemastered Tenebrous Crown" "Runemastered Tribal Mask" "Runemastered Trimmed Greaves" "Runemastered Utility Wraps" "Runemastered Velvet Cap" "Runemastered Vermeil Circlet" "Spiral Wraps"
+    BaseType == "Bloodstone Amulet" "Jade Amulet" "Lapis Amulet" "Two-Stone Ring"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -149,78 +148,24 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (70 basetypes)
+# Notable (7 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Altar Robe" "Ancient Leggings" "Armoured Vest" "Array Buckler" "Brimmed Helm" "Broadhead Quiver" "Champion Cuirass" "Cleric Vestments" "Conqueror Plate" "Covert Hood" "Decorated Helm" "Embroidered Gloves" "Engraved Bracers" "Felt Cap" "Fine Bracers" "Fur Plate" "Furtive Wraps" "Gauze Wraps" "Grand Cuisses" "Heavy Crown" "Intricate Crest Shield" "Iron Crown" "Knight Armour" "Lattice Sandals" "Martyr Crown" "Penetrating Quiver" "Primal Markings" "Revered Vestments" "Riveted Mitts" "Runeforged Fur Plate" "Runemastered Burnished Gauntlets" "Runemastered Corsair Cap" "Runemastered Doubled Gauntlets" "Runemastered Emblem Crest Shield" "Runemastered Feathered Sandals" "Runemastered Felt Cap" "Runemastered Fierce Greathelm" "Runemastered Gilded Vestments" "Runemastered Heavy Crown" "Runemastered Hunting Shoes" "Runemastered Iron Buckler" "Runemastered Iron Crown" "Runemastered Jade Tiara" "Runemastered Layered Gauntlets" "Runemastered Magus Tiara" "Runemastered Marabout Garb" "Runemastered Martyr Crown" "Runemastered Pathfinder Coat" "Runemastered Revered Vestments" "Runemastered Riveted Mitts" "Runemastered Rope Cuffs" "Runemastered Serpentscale Coat" "Runemastered Shaman Mantle" "Runemastered Shrouded Vest" "Runemastered Sombre Gloves" "Runemastered Spined Bracers" "Runemastered Spiritbone Crown" "Runemastered Tattered Robe" "Runemastered Tempered Mitts" "Runemastered Threaded Shoes" "Runemastered Titan Mitts" "Shaman Mantle" "Spired Greathelm" "Stocky Mitts" "Tattered Robe" "Tethering Bands" "Tribal Mask" "Trimmed Greaves" "Vermeil Circlet" "Viper Cap"
+    BaseType == "Amethyst Ring" "Fine Belt" "Mail Belt" "Ornate Belt" "Plate Belt" "Sapphire Ring" "Stellar Amulet"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (274 basetypes)
+# Common (18 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Aged Cuffs" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Ancient Visor" "Antler Focus" "Assassin Garb" "Barricade Tower Shield" "Beaded Circlet" "Blacksteel Tower Shield" "Blazon Crest Shield" "Blunt Quiver" "Bolstered Mitts" "Bone Raiment" "Braced Sabatons" "Braced Tower Shield" "Bronze Greaves" "Burnished Gauntlets" "Chain Mail" "Cinched Boots" "Cloaked Mail" "Closed Helm" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Crown" "Death Mask" "Doubled Gauntlets" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Enlightened Robe" "Explorer Armour" "Exquisite Vest" "Face Mask" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Fierce Greathelm" "Fire Quiver" "Firm Bracers" "Full Plate" "Gilded Vestments" "Gold Circlet" "Goldcast Cuffs" "Grand Visage" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Keth Raiment" "Lace Hood" "Laced Boots" "Layered Gauntlets" "Leather Buckler" "Leather Vest" "Leatherbound Hood" "Linen Wraps" "Lizardscale Boots" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Raiment" "Plated Vestments" "Quilted Vest" "Rampart Tower Shield" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rope Cuffs" "Rough Greaves" "Runeforged Lace Hood" "Runemastered Aged Cuffs" "Runemastered Anchorite Garb" "Runemastered Antler Focus" "Runemastered Barricade Tower Shield" "Runemastered Beaded Circlet" "Runemastered Blazon Crest Shield" "Runemastered Bolstered Mitts" "Runemastered Bone Raiment" "Runemastered Braced Sabatons" "Runemastered Braced Tower Shield" "Runemastered Bronze Greaves" "Runemastered Chain Mail" "Runemastered Cloaked Mail" "Runemastered Covered Sabatons" "Runemastered Cowled Helm" "Runemastered Crescent Targe" "Runemastered Crystal Focus" "Runemastered Cultist Crown" "Runemastered Elementalist Robe" "Runemastered Elite Greathelm" "Runemastered Embossed Boots" "Runemastered Engraved Focus" "Runemastered Face Mask" "Runemastered Feathered Robe" "Runemastered Feathered Tiara" "Runemastered Firm Bracers" "Runemastered Full Plate" "Runemastered Gold Circlet" "Runemastered Goldcast Cuffs" "Runemastered Guarded Helm" "Runemastered Hardwood Targe" "Runemastered Hermit Garb" "Runemastered Hewn Mask" "Runemastered Hexer's Robe" "Runemastered Hooded Mask" "Runemastered Horned Crown" "Runemastered Hunter Hood" "Runemastered Intricate Gloves" "Runemastered Iron Cuirass" "Runemastered Iron Greaves" "Runemastered Jewelled Gloves" "Runemastered Jingling Crest Shield" "Runemastered Keth Raiment" "Runemastered Laced Boots" "Runemastered Leather Buckler" "Runemastered Leather Vest" "Runemastered Linen Wraps" "Runemastered Lizardscale Boots" "Runemastered Mail Sabatons" "Runemastered Mail Vestments" "Runemastered Maraketh Cuirass" "Runemastered Omen Crest Shield" "Runemastered Ornate Buckler" "Runemastered Painted Tower Shield" "Runemastered Pauascale Gloves" "Runemastered Pilgrim Vestments" "Runemastered Plate Gauntlets" "Runemastered Plated Buckler" "Runemastered Plated Raiment" "Runemastered Quilted Vest" "Runemastered Rampart Tower Shield" "Runemastered Rhoahide Coat" "Runemastered Ridged Buckler" "Runemastered Ringmail Gauntlets" "Runemastered Rogue Armour" "Runemastered Rough Greaves" "Runemastered Rusted Cuirass" "Runemastered Rusted Greathelm" "Runemastered Sacrificial Mantle" "Runemastered Scout's Vest" "Runemastered Sectioned Bracers" "Runemastered Secured Leggings" "Runemastered Shabby Hood" "Runemastered Shielded Helm" "Runemastered Sigil Crest Shield" "Runemastered Silk Slippers" "Runemastered Soldier Greathelm" "Runemastered Solid Mask" "Runemastered Spiked Buckler" "Runemastered Splintered Tower Shield" "Runemastered Stacked Sabatons" "Runemastered Steel Plate" "Runemastered Stitched Gloves" "Runemastered Stone Greaves" "Runemastered Straw Sandals" "Runemastered Studded Vest" "Runemastered Suede Bracers" "Runemastered Tideseer Mantle" "Runemastered Tonal Focus" "Runemastered Torn Gloves" "Runemastered Twig Circlet" "Runemastered Twig Focus" "Runemastered Vaal Cuirass" "Runemastered Vagabond Armour" "Runemastered Veiled Mask" "Runemastered Venerable Defender" "Runemastered Verisium Cuffs" "Runemastered Visored Helm" "Runemastered Voodoo Focus" "Runemastered Votive Raiment" "Runemastered Warrior Greathelm" "Runemastered Waxed Jacket" "Runemastered Wayfarer Jacket" "Runemastered Wicker Tiara" "Runemastered Wooden Buckler" "Runemastered Woven Focus" "Runemastered Wrapped Greathelm" "Runemastered Wrapped Sandals" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacrificial Mantle" "Sacrificial Regalia" "Scale Mail" "Scalper's Jacket" "Scout's Vest" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shrouded Vest" "Sigil Crest Shield" "Silk Slippers" "Smuggler Coat" "Soldier Greathelm" "Solid Mask" "Sombre Gloves" "Spiked Buckler" "Spined Bracers" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Stitched Gloves" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Vest" "Suede Bracers" "Tempered Mitts" "Tenebrous Crown" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Torn Gloves" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Velvet Cap" "Venerable Defender" "Visceral Quiver" "Visored Helm" "Voodoo Focus" "Votive Raiment" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wooden Buckler" "Woven Focus" "Wrapped Greathelm" "Wrapped Sandals"
-    SetFontSize 22
-    SetTextColor 200 200 200
-    SetBorderColor 120 120 120
-
-# ===== Uniques - UniqueAccessories =====
-
-# Mythic (4 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Heavy Belt" "Prismatic Ring" "Ring" "Utility Belt"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
-
-# Valuable (6 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Amethyst Ring" "Jade Amulet" "Runemastered Heavy Belt" "Sapphire Ring" "Solar Amulet" "Stellar Amulet"
-    SetFontSize 36
-    SetTextColor 255 255 255
-    SetBorderColor 255 0 255
-    SetBackgroundColor 60 0 60 180
-    PlayAlertSound 4 225
-    MinimapIcon 1 Pink Star
-
-# Notable (8 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Pearl Ring" "Runemastered Veridical Chain" "Topaz Ring" "Two-Stone Ring" "Veridical Chain"
-    SetFontSize 32
-    SetTextColor 255 255 255
-    SetBorderColor 0 200 255
-    SetBackgroundColor 0 30 60 160
-
-# Common (19 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Abyssal Signet" "Amber Amulet" "Azure Amulet" "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Iron Ring" "Lapis Amulet" "Lazuli Ring" "Linen Belt" "Long Belt" "Lunar Amulet" "Mail Belt" "Ornate Belt" "Plate Belt" "Rawhide Belt" "Ruby Ring" "Wide Belt"
+    BaseType == "Abyssal Signet" "Azure Amulet" "Crimson Amulet" "Double Belt" "Emerald Ring" "Gold Amulet" "Gold Ring" "Iron Ring" "Lazuli Ring" "Linen Belt" "Long Belt" "Lunar Amulet" "Pearl Ring" "Rawhide Belt" "Ruby Ring" "Topaz Ring" "Veridical Chain" "Wide Belt"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
 # ===== Uniques - UniqueFlasks =====
-
-# Mythic (1 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Ultimate Life Flask"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
 
 # Valuable (1 basetypes)
 Show
@@ -233,98 +178,29 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (2 basetypes)
+# Notable (1 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Transcendent Mana Flask" "Ultimate Mana Flask"
+    BaseType == "Ultimate Life Flask"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (1 basetypes)
+# Common (2 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Gargantuan Life Flask"
+    BaseType == "Gargantuan Life Flask" "Transcendent Mana Flask"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
 # ===== Uniques - UniqueCharms =====
 
-# Exceptional (2 basetypes)
+# Valuable (2 basetypes)
 Show
     Rarity == Unique
     BaseType == "Golden Charm" "Silver Charm"
-    SetFontSize 40
-    SetTextColor 255 255 255
-    SetBorderColor 255 128 0
-    SetBackgroundColor 90 30 0 200
-    PlayAlertSound 6 250
-    MinimapIcon 1 Orange Star
-    PlayEffect Orange
-
-# Notable (3 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Amethyst Charm" "Stone Charm" "Thawing Charm"
-    SetFontSize 32
-    SetTextColor 255 255 255
-    SetBorderColor 0 200 255
-    SetBackgroundColor 0 30 60 160
-
-# Common (7 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Antidote Charm" "Dousing Charm" "Grounding Charm" "Ruby Charm" "Sapphire Charm" "Staunching Charm" "Topaz Charm"
-    SetFontSize 22
-    SetTextColor 200 200 200
-    SetBorderColor 120 120 120
-
-# ===== Uniques - UniqueJewels =====
-
-# Mythic (3 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Emerald" "Sapphire" "Time-Lost Diamond"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
-
-# Exceptional (3 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Diamond" "Ruby" "Timeless Jewel"
-    SetFontSize 40
-    SetTextColor 255 255 255
-    SetBorderColor 255 128 0
-    SetBackgroundColor 90 30 0 200
-    PlayAlertSound 6 250
-    MinimapIcon 1 Orange Star
-    PlayEffect Orange
-
-# ===== Uniques - UniqueSanctumRelics =====
-
-# Mythic (1 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Incense Relic"
-    SetFontSize 45
-    SetTextColor 255 255 255
-    SetBorderColor 255 215 0
-    SetBackgroundColor 140 0 0 220
-    PlayAlertSound 6 300
-    MinimapIcon 2 Yellow Star
-    PlayEffect Yellow
-
-# Valuable (1 basetypes)
-Show
-    Rarity == Unique
-    BaseType == "Vase Relic"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -332,10 +208,60 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Common (3 basetypes)
+# Notable (1 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Amphora Relic" "Seal Relic" "Tapestry Relic"
+    BaseType == "Thawing Charm"
+    SetFontSize 32
+    SetTextColor 255 255 255
+    SetBorderColor 0 200 255
+    SetBackgroundColor 0 30 60 160
+
+# Common (9 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Amethyst Charm" "Antidote Charm" "Dousing Charm" "Grounding Charm" "Ruby Charm" "Sapphire Charm" "Staunching Charm" "Stone Charm" "Topaz Charm"
+    SetFontSize 22
+    SetTextColor 200 200 200
+    SetBorderColor 120 120 120
+
+# ===== Uniques - UniqueJewels =====
+
+# Valuable (2 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Emerald" "Timeless Jewel"
+    SetFontSize 36
+    SetTextColor 255 255 255
+    SetBorderColor 255 0 255
+    SetBackgroundColor 60 0 60 180
+    PlayAlertSound 4 225
+    MinimapIcon 1 Pink Star
+
+# Notable (3 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Ruby" "Sapphire" "Time-Lost Diamond"
+    SetFontSize 32
+    SetTextColor 255 255 255
+    SetBorderColor 0 200 255
+    SetBackgroundColor 0 30 60 160
+
+# ===== Uniques - UniqueSanctumRelics =====
+
+# Notable (1 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Vase Relic"
+    SetFontSize 32
+    SetTextColor 255 255 255
+    SetBorderColor 0 200 255
+    SetBackgroundColor 0 30 60 160
+
+# Common (2 basetypes)
+Show
+    Rarity == Unique
+    BaseType == "Amphora Relic" "Tapestry Relic"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
