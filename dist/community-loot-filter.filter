@@ -3,7 +3,7 @@
 # This is an independent, community-run project — not affiliated with
 # GGG, poe.ninja, NeverSink, or FilterBlade.
 # League: Conquerors of Wraeclast
-# Generated: 2026-12-25T07:21:49.572811+00:00
+# Generated: 2026-12-26T07:20:51.116563+00:00
 #
 # Categories not covered by this filter (weapons, armour, gems, waystones, etc.)
 # intentionally fall through to the game's default visibility — this filter never
@@ -22,9 +22,9 @@ Show
     MinimapIcon 2 Yellow Star
     PlayEffect Yellow
 
-# Valuable (14 basetypes)
+# Valuable (15 basetypes)
 Show
-    BaseType == "Architect's Orb" "Core Destabiliser" "Crystallised Corruption" "Divine Orb" "Fracturing Orb" "Kamasa's Orb of Sacrifice" "Orb of Annulment" "Orb of Extraction" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Vaal Cultivation Orb"
+    BaseType == "Architect's Orb" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Divine Orb" "Fracturing Orb" "Kamasa's Orb of Sacrifice" "Orb of Annulment" "Orb of Extraction" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Vaal Cultivation Orb"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -34,7 +34,7 @@ Show
 
 # Notable (10 basetypes)
 Show
-    BaseType == "Ancient Infuser" "Chaos Orb" "Cryptic Key" "Greater Chaos Orb" "Kopec's Orb of Sacrifice" "Orb of Chance" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Vaal Armourer's Infuser"
+    BaseType == "Ancient Infuser" "Chaos Orb" "Greater Chaos Orb" "Kopec's Orb of Sacrifice" "Orb of Chance" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Vaal Armourer's Infuser" "Yugul's Orb of Sacrifice"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
@@ -47,9 +47,9 @@ Show
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
-# Chaff (4 basetypes)
+# Chaff (5 basetypes)
 Hide
-    BaseType == "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Orb of Augmentation" "Orb of Transmutation"
+    BaseType == "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Orb of Augmentation" "Orb of Transmutation" "Scroll of Wisdom"
 
 # ===== Uniques - UniqueWeapons =====
 
@@ -65,10 +65,10 @@ Show
     MinimapIcon 2 Yellow Star
     PlayEffect Yellow
 
-# Exceptional (2 basetypes)
+# Exceptional (3 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Cursed Blade" "Winged Dagger"
+    BaseType == "Aberrant Sledge" "Cursed Blade" "Winged Dagger"
     SetFontSize 40
     SetTextColor 255 255 255
     SetBorderColor 255 128 0
@@ -77,10 +77,10 @@ Show
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-# Valuable (17 basetypes)
+# Valuable (16 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Aberrant Sledge" "Commander Sword" "Runeforged Barbed Spear" "Runeforged Bloodletting Dagger" "Runeforged Composite Bow" "Runeforged Crescent Quarterstaff" "Runeforged Glass Shank" "Runeforged Morning Star" "Runeforged Pointed Maul" "Runeforged Winged Spear" "Runemastered Aberrant Sledge" "Runemastered Familial Talisman" "Runemastered Long Quarterstaff" "Runemastered Tense Crossbow" "Runemastered Torment Club" "Runemastered Vampiric Longsword" "Vampiric Longsword"
+    BaseType == "Commander Sword" "Runeforged Barbed Spear" "Runeforged Bloodletting Dagger" "Runeforged Composite Bow" "Runeforged Crescent Quarterstaff" "Runeforged Forked Spear" "Runeforged Glass Shank" "Runeforged Morning Star" "Runeforged Pointed Maul" "Runemastered Aberrant Sledge" "Runemastered Familial Talisman" "Runemastered Long Quarterstaff" "Runemastered Tense Crossbow" "Runemastered Torment Club" "Runemastered Vampiric Longsword" "Vampiric Longsword"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -88,29 +88,29 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (55 basetypes)
+# Notable (54 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Aeonic Quarterstaff" "Ashbark Talisman" "Composite Bow" "Condemned Talisman" "Covetous Blade" "Giant Maul" "Glass Shank" "Heartwood Shortbow" "Morning Star" "Pyrophyte Staff" "Runeforged Arced Blade" "Runeforged Bastard Sword" "Runeforged Changeling Talisman" "Runeforged Crone Knife" "Runeforged Crude Bow" "Runeforged Crumbling Maul" "Runeforged Cultist Greathammer" "Runeforged Dualstring Bow" "Runeforged Dyad Crossbow" "Runeforged Familial Talisman" "Runeforged Forge Maul" "Runeforged Forked Spear" "Runeforged Gothic Quarterstaff" "Runeforged Hunting Spear" "Runeforged Ironhead Spear" "Runeforged Kalguuran Forgehammer" "Runeforged Long Quarterstaff" "Runeforged Nettle Talisman" "Runeforged Oak Greathammer" "Runeforged Recurve Bow" "Runeforged Sanctuary Sword" "Runeforged Shortbow" "Runeforged Shortsword" "Runeforged Slim Mace" "Runeforged Spiked Club" "Runeforged Steelpoint Quarterstaff" "Runeforged Studded Greatclub" "Runeforged Temple Maul" "Runeforged Tense Crossbow" "Runeforged War Spear" "Runeforged Warden Bow" "Runeforged Warpick" "Runeforged Wooden Club" "Runeforged Wrapped Quarterstaff" "Runeforged Zealot Bow" "Runemastered Dyad Crossbow" "Runemastered Felled Greatclub" "Runemastered Gothic Quarterstaff" "Runemastered Ironhead Spear" "Runemastered Nettle Talisman" "Runemastered Oak Greathammer" "Runemastered Warding Quarterstaff" "Shrine Sceptre" "Torment Club" "Trarthan Cannon"
+    BaseType == "Aeonic Quarterstaff" "Ashbark Talisman" "Composite Bow" "Condemned Talisman" "Covetous Blade" "Giant Maul" "Glass Shank" "Heartwood Shortbow" "Morning Star" "Pyrophyte Staff" "Runeforged Arced Blade" "Runeforged Bastard Sword" "Runeforged Changeling Talisman" "Runeforged Crone Knife" "Runeforged Crude Bow" "Runeforged Crumbling Maul" "Runeforged Cultist Greathammer" "Runeforged Dualstring Bow" "Runeforged Dyad Crossbow" "Runeforged Familial Talisman" "Runeforged Forge Maul" "Runeforged Gothic Quarterstaff" "Runeforged Hunting Spear" "Runeforged Ironhead Spear" "Runeforged Kalguuran Forgehammer" "Runeforged Long Quarterstaff" "Runeforged Nettle Talisman" "Runeforged Oak Greathammer" "Runeforged Recurve Bow" "Runeforged Sanctuary Sword" "Runeforged Shortbow" "Runeforged Shortsword" "Runeforged Slim Mace" "Runeforged Spiked Club" "Runeforged Steelpoint Quarterstaff" "Runeforged Studded Greatclub" "Runeforged Temple Maul" "Runeforged Tense Crossbow" "Runeforged War Spear" "Runeforged Warden Bow" "Runeforged Warpick" "Runeforged Winged Spear" "Runeforged Wooden Club" "Runeforged Zealot Bow" "Runemastered Dyad Crossbow" "Runemastered Felled Greatclub" "Runemastered Gothic Quarterstaff" "Runemastered Ironhead Spear" "Runemastered Nettle Talisman" "Runemastered Oak Greathammer" "Runemastered Warding Quarterstaff" "Shrine Sceptre" "Torment Club" "Totemic Greatclub"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (99 basetypes)
+# Common (100 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Acrid Wand" "Arced Blade" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Barbed Spear" "Barrier Quarterstaff" "Bastard Sword" "Bloodletting Dagger" "Bone Wand" "Changeling Talisman" "Chiming Staff" "Chronal Sceptre" "Clasped Sceptre" "Conscripted Instrument" "Construct Hammer" "Crescent Quarterstaff" "Crone Knife" "Crude Bow" "Crumbling Maul" "Cultist Greathammer" "Desolate Crossbow" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Execratus Hammer" "Familial Talisman" "Fanatic Bow" "Felled Greatclub" "Flanged Mace" "Forge Maul" "Forked Spear" "Frigid Wand" "Galvanic Wand" "Gelid Staff" "Gothic Quarterstaff" "Grand Spear" "Greatbow" "Hardwood Spear" "Heavy Bow" "Helix Spear" "Hunting Spear" "Ironhead Spear" "Kalguuran Forgehammer" "Leaden Greathammer" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Marching Mace" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Perching Staff" "Permafrost Staff" "Piercing Crossbow" "Pointed Maul" "Pronged Spear" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Reflecting Staff" "Roaring Staff" "Rotwood Oar" "Runeforged Felled Greatclub" "Runeforged Leaden Greathammer" "Runeforged Makeshift Crossbow" "Runeforged Marching Mace" "Runeforged Sturdy Crossbow" "Sanctuary Sword" "Seaglass Spear" "Searing Wand" "Shortbow" "Shortsword" "Sickle Sword" "Siphoning Wand" "Slim Mace" "Spiked Club" "Steelpoint Quarterstaff" "Stoic Sceptre" "Studded Greatclub" "Sturdy Crossbow" "Temple Maul" "Tense Crossbow" "Totemic Greatclub" "Tribal Bow" "Twilight Longsword" "Twisted Wand" "Vicious Talisman" "Volatile Wand" "Voltaic Staff" "War Spear" "Warden Bow" "Warding Quarterstaff" "Warpick" "Winged Spear" "Withered Wand" "Wooden Club" "Wrapped Quarterstaff" "Zealot Bow"
+    BaseType == "Acrid Wand" "Arced Blade" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Barbed Spear" "Barrier Quarterstaff" "Bastard Sword" "Bloodletting Dagger" "Bone Wand" "Changeling Talisman" "Chiming Staff" "Chronal Sceptre" "Clasped Sceptre" "Conscripted Instrument" "Construct Hammer" "Crescent Quarterstaff" "Crone Knife" "Crude Bow" "Crumbling Maul" "Cultist Greathammer" "Desolate Crossbow" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Execratus Hammer" "Familial Talisman" "Fanatic Bow" "Felled Greatclub" "Flanged Mace" "Forge Maul" "Forked Spear" "Frigid Wand" "Galvanic Wand" "Gelid Staff" "Gothic Quarterstaff" "Grand Spear" "Greatbow" "Hardwood Spear" "Heavy Bow" "Helix Spear" "Hunting Spear" "Ironhead Spear" "Kalguuran Forgehammer" "Leaden Greathammer" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Marching Mace" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Perching Staff" "Permafrost Staff" "Piercing Crossbow" "Pointed Maul" "Pronged Spear" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Reflecting Staff" "Roaring Staff" "Rotwood Oar" "Runeforged Felled Greatclub" "Runeforged Leaden Greathammer" "Runeforged Makeshift Crossbow" "Runeforged Marching Mace" "Runeforged Sturdy Crossbow" "Runeforged Wrapped Quarterstaff" "Sanctuary Sword" "Seaglass Spear" "Searing Wand" "Shortbow" "Shortsword" "Sickle Sword" "Siphoning Wand" "Slim Mace" "Spiked Club" "Steelpoint Quarterstaff" "Stoic Sceptre" "Studded Greatclub" "Sturdy Crossbow" "Temple Maul" "Tense Crossbow" "Trarthan Cannon" "Tribal Bow" "Twilight Longsword" "Twisted Wand" "Vicious Talisman" "Volatile Wand" "Voltaic Staff" "War Spear" "Warden Bow" "Warding Quarterstaff" "Warpick" "Winged Spear" "Withered Wand" "Wooden Club" "Wrapped Quarterstaff" "Zealot Bow"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
 
 # ===== Uniques - UniqueArmours =====
 
-# Mythic (5 basetypes)
+# Mythic (7 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Lamellar Mail" "Runemastered Explorer Armour" "Runemastered Maji Platemail" "Silk Robe" "Tethering Bands"
+    BaseType == "Lamellar Mail" "Runemastered Explorer Armour" "Runemastered Grand Regalia" "Runemastered Lamellar Mail" "Runemastered Tribal Mask" "Silk Robe" "Tethering Bands"
     SetFontSize 45
     SetTextColor 255 255 255
     SetBorderColor 255 215 0
@@ -119,10 +119,10 @@ Show
     MinimapIcon 2 Yellow Star
     PlayEffect Yellow
 
-# Exceptional (9 basetypes)
+# Exceptional (12 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Grand Regalia" "Leather Vest" "Maji Platemail" "Runemastered Glacial Fortress" "Runemastered Grand Manchettes" "Runemastered Grand Regalia" "Runemastered Lavish Crown" "Runemastered Tribal Mask" "Tribal Mask"
+    BaseType == "Chain Tiara" "Grand Regalia" "Leather Vest" "Maji Platemail" "Moulded Mitts" "Runeforged Garment" "Runemastered Grand Manchettes" "Runemastered Intricate Crest Shield" "Runemastered Lavish Crown" "Runemastered Maji Platemail" "Runemastered Moulded Mitts" "Tribal Mask"
     SetFontSize 40
     SetTextColor 255 255 255
     SetBorderColor 255 128 0
@@ -131,10 +131,10 @@ Show
     MinimapIcon 1 Orange Star
     PlayEffect Orange
 
-# Valuable (51 basetypes)
+# Valuable (59 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Chain Tiara" "Featherweight Boots" "Grand Manchettes" "Lavish Crown" "Moulded Mitts" "Ornate Gauntlets" "Runeforged Champion Cuirass" "Runemastered Adorned Coat" "Runemastered Ancestral Mail" "Runemastered Ancient Leggings" "Runemastered Ancient Visor" "Runemastered Arcane Raiment" "Runemastered Array Buckler" "Runemastered Assassin Garb" "Runemastered Blacksteel Tower Shield" "Runemastered Braced Sabatons" "Runemastered Cinched Boots" "Runemastered Corvus Mantle" "Runemastered Covert Hood" "Runemastered Crucible Tower Shield" "Runemastered Death Mask" "Runemastered Decorated Helm" "Runemastered Embroidered Gloves" "Runemastered Fine Bracers" "Runemastered Furtive Wraps" "Runemastered Gilded Vestments" "Runemastered Grand Visage" "Runemastered Heraldric Tower Shield" "Runemastered Heroic Armour" "Runemastered Hunter Hood" "Runemastered Intricate Crest Shield" "Runemastered Jingling Crest Shield" "Runemastered Knight Armour" "Runemastered Lattice Sandals" "Runemastered Leatherbound Hood" "Runemastered Marabout Garb" "Runemastered Ornate Ringmail" "Runemastered Plumed Cap" "Runemastered Primal Markings" "Runemastered Reckoner Jacket" "Runemastered Sacrificial Regalia" "Runemastered Scale Mail" "Runemastered Serpentscale Coat" "Runemastered Shaman Mantle" "Runemastered Smuggler Coat" "Runemastered Spined Bracers" "Runemastered Trimmed Greaves" "Runemastered Velvet Cap" "Runemastered Vermeil Circlet" "Runemastered Viper Cap" "Sacred Focus"
+    BaseType == "Crucible Tower Shield" "Featherweight Boots" "Grand Manchettes" "Lavish Crown" "Ornate Gauntlets" "Runeforged Champion Cuirass" "Runeforged Conqueror Plate" "Runemastered Adorned Coat" "Runemastered Ancient Leggings" "Runemastered Ancient Visor" "Runemastered Arcane Raiment" "Runemastered Array Buckler" "Runemastered Assassin Garb" "Runemastered Blacksteel Tower Shield" "Runemastered Braced Sabatons" "Runemastered Chieftain Cuirass" "Runemastered Closed Helm" "Runemastered Corvus Mantle" "Runemastered Covert Hood" "Runemastered Crucible Tower Shield" "Runemastered Death Mask" "Runemastered Decorated Helm" "Runemastered Deified Crest Shield" "Runemastered Embroidered Gloves" "Runemastered Fine Bracers" "Runemastered Frayed Shoes" "Runemastered Furtive Wraps" "Runemastered Gilded Vestments" "Runemastered Glacial Fortress" "Runemastered Goliath Greathelm" "Runemastered Grand Visage" "Runemastered Hardwood Targe" "Runemastered Heraldric Tower Shield" "Runemastered Heroic Armour" "Runemastered Hunter Hood" "Runemastered Hunting Shoes" "Runemastered Jade Tiara" "Runemastered Jingling Crest Shield" "Runemastered Knight Armour" "Runemastered Laminate Buckler" "Runemastered Lattice Sandals" "Runemastered Leatherbound Hood" "Runemastered Monument Greaves" "Runemastered Ornate Ringmail" "Runemastered Plumed Cap" "Runemastered Primal Markings" "Runemastered Reckoner Jacket" "Runemastered Reefsteel Greaves" "Runemastered Sacrificial Regalia" "Runemastered Serpentscale Coat" "Runemastered Shaman Mantle" "Runemastered Smuggler Coat" "Runemastered Spiral Wraps" "Runemastered Trimmed Greaves" "Runemastered Vaal Tower Shield" "Runemastered Velvet Cap" "Runemastered Vermeil Circlet" "Runemastered Viper Cap" "Sacred Focus"
     SetFontSize 36
     SetTextColor 255 255 255
     SetBorderColor 255 0 255
@@ -142,19 +142,19 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (130 basetypes)
+# Notable (134 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Array Buckler" "Blacksteel Tower Shield" "Brimmed Helm" "Conqueror Plate" "Crucible Tower Shield" "Decorated Helm" "Deified Crest Shield" "Embroidered Gloves" "Engraved Bracers" "Fine Bracers" "Garment" "Intricate Crest Shield" "Knight Armour" "Ornate Ringmail" "Plumed Cap" "Primed Quiver" "Reckoner Jacket" "Riveted Mitts" "Runeforged Fur Plate" "Runemastered Anchorite Garb" "Runemastered Ancient Mail" "Runemastered Barricade Tower Shield" "Runemastered Beaded Circlet" "Runemastered Bold Sabatons" "Runemastered Bolstered Mitts" "Runemastered Brimmed Helm" "Runemastered Bronze Greaves" "Runemastered Buckled Wraps" "Runemastered Cleric Vestments" "Runemastered Cloaked Mail" "Runemastered Corsair Cap" "Runemastered Covered Sabatons" "Runemastered Cowled Helm" "Runemastered Crescent Targe" "Runemastered Crystal Focus" "Runemastered Cultist Crown" "Runemastered Doubled Gauntlets" "Runemastered Elementalist Robe" "Runemastered Emblem Crest Shield" "Runemastered Embossed Boots" "Runemastered Exquisite Vest" "Runemastered Feathered Sandals" "Runemastered Felt Cap" "Runemastered Fierce Greathelm" "Runemastered Firm Bracers" "Runemastered Full Plate" "Runemastered Gauze Wraps" "Runemastered Gladiator Armour" "Runemastered Gold Circlet" "Runemastered Goldcast Cuffs" "Runemastered Hardwood Targe" "Runemastered Havoc Raiment" "Runemastered Heavy Crown" "Runemastered Hermit Garb" "Runemastered Hewn Mask" "Runemastered Hexer's Robe" "Runemastered Hooded Mask" "Runemastered Hunting Shoes" "Runemastered Intricate Gloves" "Runemastered Iron Buckler" "Runemastered Iron Crown" "Runemastered Iron Cuirass" "Runemastered Iron Greaves" "Runemastered Ironclad Vestments" "Runemastered Jade Tiara" "Runemastered Jewelled Gloves" "Runemastered Lace Hood" "Runemastered Laced Boots" "Runemastered Layered Gauntlets" "Runemastered Lizardscale Boots" "Runemastered Magus Tiara" "Runemastered Mail Sabatons" "Runemastered Mail Vestments" "Runemastered Maraketh Cuirass" "Runemastered Omen Crest Shield" "Runemastered Painted Tower Shield" "Runemastered Pathfinder Coat" "Runemastered Pauascale Gloves" "Runemastered Pilgrim Vestments" "Runemastered Plate Gauntlets" "Runemastered Quilted Vest" "Runemastered Rampart Tower Shield" "Runemastered Revered Vestments" "Runemastered Rhoahide Coat" "Runemastered Ringmail Gauntlets" "Runemastered Riveted Mitts" "Runemastered Rogue Armour" "Runemastered Rope Cuffs" "Runemastered Rough Greaves" "Runemastered Rusted Greathelm" "Runemastered Sacrificial Mantle" "Runemastered Scholar's Raiment" "Runemastered Sectioned Bracers" "Runemastered Secured Leggings" "Runemastered Shielded Helm" "Runemastered Shrouded Vest" "Runemastered Silk Slippers" "Runemastered Solid Mask" "Runemastered Sombre Gloves" "Runemastered Spiked Buckler" "Runemastered Spired Greathelm" "Runemastered Stacked Sabatons" "Runemastered Stitched Gloves" "Runemastered Stocky Mitts" "Runemastered Stone Greaves" "Runemastered Studded Boots" "Runemastered Studded Vest" "Runemastered Suede Bracers" "Runemastered Tattered Robe" "Runemastered Tempered Mitts" "Runemastered Tenebrous Crown" "Runemastered Tideseer Mantle" "Runemastered Tonal Focus" "Runemastered Torn Gloves" "Runemastered Vaal Cuirass" "Runemastered Veiled Mask" "Runemastered Visored Helm" "Runemastered Voodoo Focus" "Runemastered Votive Raiment" "Runemastered Warrior Greathelm" "Runemastered Waxed Jacket" "Runemastered Wayfarer Jacket" "Runemastered Woven Focus" "Runemastered Wrapped Sandals" "Sacral Quiver" "Shaman Mantle" "Spiral Wraps" "Spired Greathelm" "Trimmed Greaves" "Vermeil Circlet"
+    BaseType == "Array Buckler" "Blacksteel Tower Shield" "Brimmed Helm" "Conqueror Plate" "Decorated Helm" "Deified Crest Shield" "Embroidered Gloves" "Engraved Bracers" "Fine Bracers" "Furtive Wraps" "Garment" "Intricate Crest Shield" "Knight Armour" "Ornate Ringmail" "Plumed Cap" "Primed Quiver" "Riveted Mitts" "Runeforged Fur Plate" "Runemastered Ancestral Mail" "Runemastered Anchorite Garb" "Runemastered Ascetic Garb" "Runemastered Barricade Tower Shield" "Runemastered Beaded Circlet" "Runemastered Blazon Crest Shield" "Runemastered Bold Sabatons" "Runemastered Bolstered Mitts" "Runemastered Braced Tower Shield" "Runemastered Brimmed Helm" "Runemastered Bronze Greaves" "Runemastered Buckled Wraps" "Runemastered Cinched Boots" "Runemastered Cloaked Mail" "Runemastered Corsair Cap" "Runemastered Cowled Helm" "Runemastered Crescent Targe" "Runemastered Crystal Focus" "Runemastered Cultist Crown" "Runemastered Doubled Gauntlets" "Runemastered Elementalist Robe" "Runemastered Emblem Crest Shield" "Runemastered Embossed Boots" "Runemastered Engraved Focus" "Runemastered Face Mask" "Runemastered Feathered Sandals" "Runemastered Felt Cap" "Runemastered Fierce Greathelm" "Runemastered Firm Bracers" "Runemastered Full Plate" "Runemastered Gauze Wraps" "Runemastered Gladiator Armour" "Runemastered Gold Circlet" "Runemastered Goldcast Cuffs" "Runemastered Havoc Raiment" "Runemastered Hermit Garb" "Runemastered Hewn Mask" "Runemastered Hexer's Robe" "Runemastered Hooded Mask" "Runemastered Intricate Gloves" "Runemastered Iron Buckler" "Runemastered Iron Crown" "Runemastered Iron Cuirass" "Runemastered Iron Greaves" "Runemastered Ironclad Vestments" "Runemastered Jewelled Gloves" "Runemastered Lace Hood" "Runemastered Laced Boots" "Runemastered Layered Gauntlets" "Runemastered Leather Buckler" "Runemastered Lizardscale Boots" "Runemastered Magus Tiara" "Runemastered Mail Sabatons" "Runemastered Mail Vestments" "Runemastered Marabout Garb" "Runemastered Maraketh Cuirass" "Runemastered Omen Crest Shield" "Runemastered Ornate Buckler" "Runemastered Pathfinder Coat" "Runemastered Pauascale Gloves" "Runemastered Pilgrim Vestments" "Runemastered Plate Gauntlets" "Runemastered Quilted Vest" "Runemastered Rampart Tower Shield" "Runemastered Revered Vestments" "Runemastered Ringmail Gauntlets" "Runemastered Riveted Mitts" "Runemastered Rogue Armour" "Runemastered Rough Greaves" "Runemastered Rusted Greathelm" "Runemastered Sacrificial Mantle" "Runemastered Scale Mail" "Runemastered Scholar's Raiment" "Runemastered Sectioned Bracers" "Runemastered Secured Leggings" "Runemastered Shielded Helm" "Runemastered Shrouded Vest" "Runemastered Silk Slippers" "Runemastered Sombre Gloves" "Runemastered Spined Bracers" "Runemastered Spired Greathelm" "Runemastered Stacked Sabatons" "Runemastered Steel Plate" "Runemastered Stitched Gloves" "Runemastered Stocky Mitts" "Runemastered Stone Greaves" "Runemastered Strider Vest" "Runemastered Studded Boots" "Runemastered Studded Vest" "Runemastered Suede Bracers" "Runemastered Tattered Robe" "Runemastered Tempered Mitts" "Runemastered Tenebrous Crown" "Runemastered Threaded Shoes" "Runemastered Tideseer Mantle" "Runemastered Titan Mitts" "Runemastered Tonal Focus" "Runemastered Torn Gloves" "Runemastered Twig Focus" "Runemastered Vaal Cuirass" "Runemastered Veiled Mask" "Runemastered Verisium Cuffs" "Runemastered Visored Helm" "Runemastered Voodoo Focus" "Runemastered Votive Raiment" "Runemastered Warrior Greathelm" "Runemastered Waxed Jacket" "Runemastered Wayfarer Jacket" "Runemastered Woven Focus" "Runemastered Wrapped Sandals" "Shaman Mantle" "Spiral Wraps" "Spired Greathelm" "Trimmed Greaves" "Vermeil Circlet" "Viper Cap"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (221 basetypes)
+# Common (222 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Adorned Coat" "Aged Cuffs" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Leggings" "Ancient Mail" "Ancient Visor" "Antler Focus" "Arcane Raiment" "Ascetic Garb" "Assassin Garb" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment" "Braced Sabatons" "Braced Tower Shield" "Broadhead Quiver" "Bronze Greaves" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Champion Cuirass" "Chieftain Cuirass" "Cinched Boots" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Crown" "Death Mask" "Destroyer Mitts" "Doubled Gauntlets" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Explorer Armour" "Exquisite Vest" "Face Mask" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felt Cap" "Fierce Greathelm" "Fire Quiver" "Firm Bracers" "Frayed Shoes" "Full Plate" "Fur Plate" "Furtive Wraps" "Gauze Wraps" "Gilded Vestments" "Glacial Fortress" "Gladiator Armour" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Grand Cuisses" "Grand Visage" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Crown" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Lattice Sandals" "Layered Gauntlets" "Leather Buckler" "Leatherbound Hood" "Lizardscale Boots" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Monument Greaves" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Penetrating Quiver" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Primal Markings" "Quilted Vest" "Rampart Tower Shield" "Reefsteel Greaves" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rope Cuffs" "Rough Greaves" "Runemastered Aged Cuffs" "Runemastered Bone Raiment" "Runemastered Braced Tower Shield" "Runemastered Chain Mail" "Runemastered Elite Greathelm" "Runemastered Engraved Focus" "Runemastered Feathered Robe" "Runemastered Guarded Helm" "Runemastered Horned Crown" "Runemastered Keth Raiment" "Runemastered Leather Buckler" "Runemastered Ridged Buckler" "Runemastered Rusted Cuirass" "Runemastered Scout's Vest" "Runemastered Shabby Hood" "Runemastered Sigil Crest Shield" "Runemastered Soldier Greathelm" "Runemastered Spiritbone Crown" "Runemastered Splintered Tower Shield" "Runemastered Straw Sandals" "Runemastered Twig Circlet" "Runemastered Venerable Defender" "Runemastered Verisium Cuffs" "Runemastered Wicker Tiara" "Runemastered Wooden Buckler" "Runemastered Wrapped Greathelm" "Rusted Cuirass" "Rusted Greathelm" "Sacrificial Mantle" "Sacrificial Regalia" "Scale Mail" "Scholar's Raiment" "Scout's Vest" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shrouded Vest" "Sigil Crest Shield" "Silk Slippers" "Smuggler Coat" "Soldier Greathelm" "Solid Mask" "Sombre Gloves" "Spiked Buckler" "Spined Bracers" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Stitched Gloves" "Stocky Mitts" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Boots" "Studded Vest" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Tenebrous Crown" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Torn Gloves" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Viper Cap" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Voodoo Focus" "Votive Raiment" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wooden Buckler" "Woven Focus" "Wrapped Greathelm" "Wrapped Sandals"
+    BaseType == "Adorned Coat" "Aged Cuffs" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Leggings" "Ancient Mail" "Ancient Visor" "Antler Focus" "Arcane Raiment" "Ascetic Garb" "Assassin Garb" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment" "Braced Sabatons" "Braced Tower Shield" "Broadhead Quiver" "Bronze Greaves" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Champion Cuirass" "Chieftain Cuirass" "Cinched Boots" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Crown" "Death Mask" "Destroyer Mitts" "Doubled Gauntlets" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Explorer Armour" "Exquisite Vest" "Face Mask" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felt Cap" "Fierce Greathelm" "Fire Quiver" "Firm Bracers" "Frayed Shoes" "Full Plate" "Fur Plate" "Gauze Wraps" "Gilded Vestments" "Glacial Fortress" "Gladiator Armour" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Grand Cuisses" "Grand Visage" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Crown" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Lattice Sandals" "Layered Gauntlets" "Leather Buckler" "Leatherbound Hood" "Lizardscale Boots" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Monument Greaves" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Penetrating Quiver" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Primal Markings" "Quilted Vest" "Rampart Tower Shield" "Reckoner Jacket" "Reefsteel Greaves" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rope Cuffs" "Rough Greaves" "Runemastered Aged Cuffs" "Runemastered Bone Raiment" "Runemastered Chain Mail" "Runemastered Cleric Vestments" "Runemastered Covered Sabatons" "Runemastered Elite Greathelm" "Runemastered Feathered Robe" "Runemastered Guarded Helm" "Runemastered Horned Crown" "Runemastered Keth Raiment" "Runemastered Painted Tower Shield" "Runemastered Rhoahide Coat" "Runemastered Ridged Buckler" "Runemastered Rusted Cuirass" "Runemastered Scout's Vest" "Runemastered Shabby Hood" "Runemastered Sigil Crest Shield" "Runemastered Soldier Greathelm" "Runemastered Spiked Buckler" "Runemastered Spiritbone Crown" "Runemastered Splintered Tower Shield" "Runemastered Straw Sandals" "Runemastered Twig Circlet" "Runemastered Venerable Defender" "Runemastered Wicker Tiara" "Runemastered Wooden Buckler" "Runemastered Wrapped Greathelm" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacrificial Mantle" "Sacrificial Regalia" "Scale Mail" "Scholar's Raiment" "Scout's Vest" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shrouded Vest" "Sigil Crest Shield" "Silk Slippers" "Smuggler Coat" "Soldier Greathelm" "Solid Mask" "Sombre Gloves" "Spiked Buckler" "Spined Bracers" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Stitched Gloves" "Stocky Mitts" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Boots" "Studded Vest" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Tenebrous Crown" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Torn Gloves" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Voodoo Focus" "Votive Raiment" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wooden Buckler" "Woven Focus" "Wrapped Greathelm" "Wrapped Sandals"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
@@ -226,19 +226,19 @@ Show
     PlayAlertSound 4 225
     MinimapIcon 1 Pink Star
 
-# Notable (2 basetypes)
+# Notable (3 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Transcendent Mana Flask" "Ultimate Mana Flask"
+    BaseType == "Transcendent Mana Flask" "Ultimate Life Flask" "Ultimate Mana Flask"
     SetFontSize 32
     SetTextColor 255 255 255
     SetBorderColor 0 200 255
     SetBackgroundColor 0 30 60 160
 
-# Common (2 basetypes)
+# Common (1 basetypes)
 Show
     Rarity == Unique
-    BaseType == "Gargantuan Life Flask" "Ultimate Life Flask"
+    BaseType == "Gargantuan Life Flask"
     SetFontSize 22
     SetTextColor 200 200 200
     SetBorderColor 120 120 120
@@ -336,16 +336,17 @@ Show
     MinimapIcon 2 Yellow Star
     PlayEffect Yellow
 
-# Valuable (1 basetypes)
+# Exceptional (1 basetypes)
 Show
     Rarity == Unique
     BaseType == "Vase Relic"
-    SetFontSize 36
+    SetFontSize 40
     SetTextColor 255 255 255
-    SetBorderColor 255 0 255
-    SetBackgroundColor 60 0 60 180
-    PlayAlertSound 4 225
-    MinimapIcon 1 Pink Star
+    SetBorderColor 255 128 0
+    SetBackgroundColor 90 30 0 200
+    PlayAlertSound 6 250
+    MinimapIcon 1 Orange Star
+    PlayEffect Orange
 
 # Common (3 basetypes)
 Show
